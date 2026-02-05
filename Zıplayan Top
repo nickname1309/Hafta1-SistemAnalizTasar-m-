@@ -1,0 +1,26 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Zıplayan_Top
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            double yukseklik,zıplama=0;
+            yukseklik = 5;
+            do
+            {
+                yukseklik = yukseklik / 2;
+                zıplama++;
+                Console.WriteLine(yukseklik);
+                Console.WriteLine("Top zıpladı");
+            } while (0 < yukseklik);
+            Console.WriteLine(zıplama);
+            Console.ReadLine();
+        }
+    }
+}
